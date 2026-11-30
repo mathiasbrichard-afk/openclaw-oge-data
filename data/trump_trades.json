@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T21:31:40Z",
+  "last_updated": "2026-11-30T10:53:22Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -132,28 +132,6 @@
       "filing_date": "2026-11-19",
       "amount_raw": "S50 001 - $100,000",
       "amount_lower": 50
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "PAPA JOHNS INTL INC",
-      "ticker": "N/A",
-      "type": "Buy",
-      "date": "2026-08-31",
-      "filing_date": "2026-10-08",
-      "amount_raw": "No $1,001 - $15,000\nNo $1,OD1 - $15000",
-      "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "WALKER & DUNLOP INC",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-08-31",
-      "filing_date": "2026-10-08",
-      "amount_raw": "No $15,001 - $50,000",
-      "amount_lower": 15001
     }
   ]
 }
