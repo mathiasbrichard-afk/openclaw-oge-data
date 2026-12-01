@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T10:53:22Z",
+  "last_updated": "2026-12-01T04:21:44Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -110,28 +110,6 @@
       "filing_date": "2026-11-19",
       "amount_raw": "$15,001 - $50000",
       "amount_lower": 15001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "XYLEM INC",
-      "ticker": "N/A",
-      "type": "Buy",
-      "date": "2026-09-01",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$15,001 - $50000",
-      "amount_lower": 15001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "APPLOVIN CORPORATION",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-01",
-      "filing_date": "2026-11-19",
-      "amount_raw": "S50 001 - $100,000",
-      "amount_lower": 50
     }
   ]
 }
