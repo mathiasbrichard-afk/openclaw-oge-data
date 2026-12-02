@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T04:21:44Z",
+  "last_updated": "2026-12-02T05:16:33Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -88,28 +88,6 @@
       "filing_date": "2026-11-19",
       "amount_raw": "$500,001 - $1,000,000",
       "amount_lower": 500001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "LOWES COMPANIES INC",
-      "ticker": "N/A",
-      "type": "Buy",
-      "date": "2026-09-02",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$1,001, - $15,000",
-      "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "SALINA KS IN\"TERNAI. IMPT 2026A OB BIE 5.00 % Duo Oct 1, 2027",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-02",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$15,001 - $50000",
-      "amount_lower": 15001
     }
   ]
 }
