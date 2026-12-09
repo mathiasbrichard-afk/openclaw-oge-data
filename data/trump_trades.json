@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T19:56:57Z",
+  "last_updated": "2026-12-09T04:31:31Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -65,17 +65,6 @@
       "date": "2026-09-10",
       "filing_date": "2026-11-19",
       "amount_raw": "$1,001 - $15000",
-      "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "BROADCOM INC",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-09",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$1,001 - $15,000",
       "amount_lower": 1001
     }
   ]
