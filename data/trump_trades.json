@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T22:58:53Z",
+  "last_updated": "2026-12-10T16:13:32Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -54,17 +54,6 @@
       "date": "2026-09-11",
       "filing_date": "2026-11-19",
       "amount_raw": "No $1,001 - $15,000",
-      "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "KRYSTAL BIOTECH INC",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-10",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$1,001 - $15000",
       "amount_lower": 1001
     }
   ]
