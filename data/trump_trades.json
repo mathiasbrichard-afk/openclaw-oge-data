@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T16:13:32Z",
+  "last_updated": "2026-12-11T09:56:40Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -33,28 +33,6 @@
       "filing_date": "2026-11-19",
       "amount_raw": "No $15,001 - $50000",
       "amount_lower": 15001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "ZOETISINC",
-      "ticker": "N/A",
-      "type": "Buy",
-      "date": "2026-09-11",
-      "filing_date": "2026-11-19",
-      "amount_raw": "$15,001 - $50,000",
-      "amount_lower": 15001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "EXELON CORP",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-11",
-      "filing_date": "2026-11-19",
-      "amount_raw": "No $1,001 - $15,000",
-      "amount_lower": 1001
     }
   ]
 }
