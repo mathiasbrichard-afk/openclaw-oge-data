@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T18:35:10Z",
+  "last_updated": "2026-12-17T01:14:48Z",
   "trades": [
     {
       "member": "Donald Trump",
@@ -22,17 +22,6 @@
       "filing_date": "2026-11-19",
       "amount_raw": "No $1,001 - $15,000",
       "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "ROCKWELL AUTOMATION INC",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-17",
-      "filing_date": "2026-11-19",
-      "amount_raw": "No $15,001 - $50000",
-      "amount_lower": 15001
     }
   ]
 }
