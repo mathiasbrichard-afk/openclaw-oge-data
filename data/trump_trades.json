@@ -1,27 +1,4 @@
 {
-  "last_updated": "2026-12-23T23:55:26Z",
-  "trades": [
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "PAYPAL HLDGS INC",
-      "ticker": "N/A",
-      "type": "Sell",
-      "date": "2026-09-24",
-      "filing_date": "2026-11-19",
-      "amount_raw": "No $1,001, - $15,000",
-      "amount_lower": 1001
-    },
-    {
-      "member": "Donald Trump",
-      "owner": "Filer",
-      "asset": "DUKE ENERGY CORP",
-      "ticker": "N/A",
-      "type": "Buy",
-      "date": "2026-09-24",
-      "filing_date": "2026-11-19",
-      "amount_raw": "No $1,001 - $15,000",
-      "amount_lower": 1001
-    }
-  ]
+  "last_updated": "2026-12-24T08:07:41Z",
+  "trades": []
 }
